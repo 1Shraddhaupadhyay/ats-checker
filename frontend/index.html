@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ATS Keyword Checker</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="container">
+    <header>
+      <span class="badge">FastAPI + Python</span>
+      <h1>Resume vs JD Match Checker</h1>
+      <p>Upload your resume (PDF/DOCX/TXT) or paste text to spot missing keywords.</p>
+    </header>
+
+    <section class="grid">
+      <div class="card">
+        <label for="resumeFile">Upload Resume (PDF, DOCX, TXT)</label>
+        <input type="file" id="resumeFile" accept=".pdf,.docx,.txt" />
+        <label for="resume" class="mt-12">Or Paste Resume Text</label>
+        <textarea id="resume" placeholder="Paste resume text..."></textarea>
+      </div>
+
+      <div class="card">
+        <label for="jd">Job Description</label>
+        <textarea id="jd" placeholder="Paste job description..."></textarea>
+      </div>
+    </section>
+
+    <button id="checkBtn">Check Match Score</button>
+    <p id="statusMsg" class="status hidden"></p>
+
+    <section id="result" class="card result hidden">
+      <div class="score-row">
+        <span>Match Score</span>
+        <strong id="score">0%</strong>
+      </div>
+      <p><strong>Matched:</strong> <span id="matched"></span></p>
+      <p><strong>Missing:</strong> <span id="missing"></span></p>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
