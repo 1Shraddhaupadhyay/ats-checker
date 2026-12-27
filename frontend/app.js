@@ -1,4 +1,4 @@
-const API_BASE = "http://127.0.0.1:8000"; // Render deploy ke baad apna backend URL daalein
+const API_BASE = "http://127.0.0.1:8000"; 
 
 const btn = document.getElementById("checkBtn");
 const statusMsg = document.getElementById("statusMsg");
