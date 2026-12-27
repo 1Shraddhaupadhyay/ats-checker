@@ -10,7 +10,7 @@ app = FastAPI(title="ATS Match Checker API")
 
 app.add_middleware(
     CORSMiddleware,
-    allow_origins=["*"],  # Deploy ke baad apna Netlify URL daal dena
+    allow_origins=["*"],  
     allow_methods=["*"],
     allow_headers=["*"],
 )
